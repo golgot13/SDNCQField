@@ -1,0 +1,5 @@
+{
+  "name": "QField Web",
+  "description": "Touch-optimized field GIS mapping, digitizing, measurement, GNSS tracking, and spatial data collection workspace modeled on QField for QGIS.",
+  "requestFramePermissions": []
+}
